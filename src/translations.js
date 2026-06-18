@@ -1,0 +1,418 @@
+const translations = {
+  fr: {
+    nav: {
+      home: 'Accueil',
+      about: 'A propos',
+      activities: 'Activites',
+      contact: 'Contact',
+      cta: 'Contactez-nous',
+    },
+    hero: {
+      badge: 'Centre de Formation',
+      title1: 'Malek',
+      title2: 'Centre',
+      subtitle: "Centre d'apprentissage et de formation offrant des programmes varies : Quran, Francais, Anglais, Peinture et Lecture",
+      cta1: 'Nos Activites',
+      cta2: 'Contactez-nous',
+    },
+    about: {
+      badge: 'A propos',
+      title: 'Qui sommes-nous',
+      description: "Le Centre Malek est un etablissement d'apprentissage et de formation dedie a l'excellence. Fonde par Malek, notre centre offre des programmes varies pour toute la famille : cours de Quran, langues, art et bien plus.",
+      features: [
+        {
+          title: 'Apprentissage du Quran',
+          desc: "Cours de recitation, memorisation et tajwid avec nos oustaz qualifies. Apprenez le livre saint dans un cadre bienveillant.",
+        },
+        {
+          title: 'Club Francais',
+          desc: "Apprenez le francais avec nos formateurs natifs. Cours pour tous les niveaux, du debutant a l'avance.",
+        },
+        {
+          title: 'Club Anglais',
+          desc: "Maitrisez l'anglais grace a nos methodes innovantes. Conversation, grammaire et preparation aux certifications.",
+        },
+        {
+          title: 'Peinture et Art',
+          desc: "Developpez votre creativite avec nos ateliers de peinture. Art traditionnel et moderne pour tous les ages.",
+        },
+        {
+          title: 'Club Lecture',
+          desc: "Enrichissez vos connaissances avec notre bibliotheque et nos clubs de lecture. Developpez l'amour du savoir.",
+        },
+        {
+          title: "Club d'Ete",
+          desc: "Programme special pendant les vacances d'ete. Activites ludiques et educatives pour occuper vos enfants.",
+        },
+      ],
+    },
+    activities: {
+      badge: 'Nos Activites',
+      title: 'Decouvrez nos activites',
+      description: 'Des programmes varies pour tous les ages et tous les gouts',
+      learn: 'Decouvrir',
+      quran: {
+        title: 'Apprentissage du Quran',
+        desc: 'Cours complets de recitation, memorisation et tajwid. Nos oustaz experimentes vous accompagnent dans votre parcours spirituel.',
+        features: ['Recitation correcte', 'Memorisation guidee', 'Tajwid avance', 'Hifz complet'],
+      },
+      french: {
+        title: 'Club Francais',
+        desc: "Cours de francais pour tous les niveaux. Methodes modernes et interactives pour un apprentissage rapide et efficace.",
+        features: ['Conversation', 'Grammaire', 'Expression ecrite', 'Preparation DELF'],
+      },
+      english: {
+        title: 'Club Anglais',
+        desc: "Maitrisez l'anglais avec nos formateurs certifies. Cours pratiques axes sur la conversation et les situations reelles.",
+        features: ['Speaking', 'Writing', 'Grammar', 'IELTS Preparation'],
+      },
+      paint: {
+        title: 'Peinture et Arts',
+        desc: "Ateliers creatifs pour developper votre talent artistique. Peinture a l'huile, aquarelle, dessin et arts plastiques.",
+        features: ['Peinture', 'Dessin', 'Arts plastiques', 'Expositions'],
+      },
+      book: {
+        title: 'Club Lecture',
+        desc: "Developpez l'amour de la lecture et enrichissez vos connaissances. Bibliotheque riche et seances de lecture animees.",
+        features: ['Bibliotheque', 'Clubs de lecture', 'Contes', 'Debats'],
+      },
+      summer: {
+        title: "Club d'Ete",
+        desc: "Programme special vacances d'ete avec des activites ludiques et educatives. Sport, sorties et apprentissage.",
+        features: ['Activites sportives', 'Sorties educatives', 'Loisirs', 'Perfectionnement'],
+      },
+    },
+    kids: {
+      badge: 'Apprentissage ludique',
+      title: 'Apprendre en s\'amusant',
+      description: 'Nos methodes pedagogiques transforment chaque lecon en aventure. Les enfants apprennent mieux quand ils s\'amusent !',
+      items: [
+        {
+          title: 'Jeux Educatifs',
+          desc: 'Quiz interactifs et defis pour stimuler la curiosite naturelle des enfants.',
+          emoji: 'Puzzle',
+        },
+        {
+          title: 'Ateliers Creatifs',
+          desc: 'Dessin, bricolage et creation artistique pour developper l\'imagination.',
+          emoji: 'Palette',
+        },
+        {
+          title: 'Histoires & Conte',
+          desc: 'Recits magnifiques et conteurs passionnes qui donnent vie aux lecons.',
+          emoji: 'Livre',
+        },
+        {
+          title: 'Chants & Musique',
+          desc: 'Melodies educatives et chansons pour apprendre en rythme.',
+          emoji: 'Musique',
+        },
+      ],
+    },
+    contact: {
+      badge: 'Contact',
+      title: 'Contactez-nous',
+      formTitle: 'Envoyez-nous un message',
+      name: 'Votre nom',
+      email: 'Votre email',
+      subject: 'Selectionnez une activite',
+      message: 'Votre message...',
+      send: 'Envoyer le message',
+      phone: 'Telephone / WhatsApp',
+      facebook: 'Facebook',
+      facebookLink: 'Suivez-nous sur Facebook',
+      address: 'Adresse',
+      addressValue: 'Jamee3 Taba9, pres de la mosque Taba9',
+      hours: 'Horaires',
+      hoursValue: 'Lun - Sam: 8h00 - 18h00',
+      ctaTitle: 'Inscrivez-vous maintenant !',
+      ctaDesc: 'Places limitees - Contactez-nous directement',
+    },
+    footer: {
+      desc: "Centre d'apprentissage fonde par Malek. Quran, langues, art et bien plus.",
+      quickLinks: 'Liens rapides',
+      activities: 'Nos Activites',
+      contact: 'Contact',
+      copyright: '2026 Malek Centre. Tous droits reserves.',
+      made: 'Fait avec amour pour l\'apprentissage',
+    },
+  },
+  en: {
+    nav: {
+      home: 'Home',
+      about: 'About',
+      activities: 'Activities',
+      contact: 'Contact',
+      cta: 'Contact Us',
+    },
+    hero: {
+      badge: 'Training Center',
+      title1: 'Malek',
+      title2: 'Centre',
+      subtitle: 'Learning and training center offering varied programs: Quran, French, English, Painting and Reading',
+      cta1: 'Our Activities',
+      cta2: 'Contact Us',
+    },
+    about: {
+      badge: 'About',
+      title: 'Who we are',
+      description: "Malek Centre is a learning and training establishment dedicated to excellence. Founded by Malek, our center offers varied programs for the whole family: Quran courses, languages, art and more.",
+      features: [
+        {
+          title: 'Quran Learning',
+          desc: 'Recitation, memorization and tajwid courses with our qualified teachers. Learn the holy book in a welcoming environment.',
+        },
+        {
+          title: 'French Club',
+          desc: "Learn French with our native speakers. Courses for all levels, from beginner to advanced.",
+        },
+        {
+          title: 'English Club',
+          desc: "Master English with our innovative methods. Conversation, grammar and certification preparation.",
+        },
+        {
+          title: 'Painting and Art',
+          desc: 'Develop your creativity with our painting workshops. Traditional and modern art for all ages.',
+        },
+        {
+          title: 'Reading Club',
+          desc: 'Enrich your knowledge with our library and reading clubs. Develop a love for learning.',
+        },
+        {
+          title: 'Summer Club',
+          desc: 'Special program during summer holidays. Fun and educational activities for your children.',
+        },
+      ],
+    },
+    activities: {
+      badge: 'Our Activities',
+      title: 'Discover our activities',
+      description: 'Varied programs for all ages and tastes',
+      learn: 'Discover',
+      quran: {
+        title: 'Quran Learning',
+        desc: 'Complete recitation, memorization and tajwid courses. Our experienced teachers guide you in your spiritual journey.',
+        features: ['Correct recitation', 'Guided memorization', 'Advanced tajwid', 'Complete Hifz'],
+      },
+      french: {
+        title: 'French Club',
+        desc: 'French courses for all levels. Modern and interactive methods for quick and effective learning.',
+        features: ['Conversation', 'Grammar', 'Written expression', 'DELF Preparation'],
+      },
+      english: {
+        title: 'English Club',
+        desc: 'Master English with our certified teachers. Practical courses focused on conversation and real situations.',
+        features: ['Speaking', 'Writing', 'Grammar', 'IELTS Preparation'],
+      },
+      paint: {
+        title: 'Painting and Arts',
+        desc: 'Creative workshops to develop your artistic talent. Oil painting, watercolor, drawing and plastic arts.',
+        features: ['Painting', 'Drawing', 'Plastic arts', 'Exhibitions'],
+      },
+      book: {
+        title: 'Reading Club',
+        desc: 'Develop a love for reading and enrich your knowledge. Rich library and animated reading sessions.',
+        features: ['Library', 'Reading clubs', 'Stories', 'Debates'],
+      },
+      summer: {
+        title: 'Summer Club',
+        desc: 'Special summer holiday program with fun and educational activities. Sports, outings and learning.',
+        features: ['Sports activities', 'Educational outings', 'Leisure', 'Improvement'],
+      },
+    },
+    kids: {
+      badge: 'Fun Learning',
+      title: 'Learning through play',
+      description: 'Our pedagogical methods transform every lesson into an adventure. Children learn better when they have fun!',
+      items: [
+        {
+          title: 'Educational Games',
+          desc: 'Interactive quizzes and challenges to stimulate children\'s natural curiosity.',
+          emoji: 'Puzzle',
+        },
+        {
+          title: 'Creative Workshops',
+          desc: 'Drawing, crafts and artistic creation to develop imagination.',
+          emoji: 'Palette',
+        },
+        {
+          title: 'Stories & Tales',
+          desc: 'Beautiful stories and passionate storytellers that bring lessons to life.',
+          emoji: 'Book',
+        },
+        {
+          title: 'Songs & Music',
+          desc: 'Educational melodies and songs to learn with rhythm.',
+          emoji: 'Music',
+        },
+      ],
+    },
+    contact: {
+      badge: 'Contact',
+      title: 'Contact Us',
+      formTitle: 'Send us a message',
+      name: 'Your name',
+      email: 'Your email',
+      subject: 'Select an activity',
+      message: 'Your message...',
+      send: 'Send message',
+      phone: 'Phone / WhatsApp',
+      facebook: 'Facebook',
+      facebookLink: 'Follow us on Facebook',
+      address: 'Address',
+      addressValue: 'Jamee3 Taba9, near Taba9 mosque',
+      hours: 'Hours',
+      hoursValue: 'Mon - Sat: 8am - 6pm',
+      ctaTitle: 'Register now!',
+      ctaDesc: 'Limited places - Contact us directly',
+    },
+    footer: {
+      desc: 'Learning center founded by Malek. Quran, languages, art and more.',
+      quickLinks: 'Quick Links',
+      activities: 'Our Activities',
+      contact: 'Contact',
+      copyright: '2026 Malek Centre. All rights reserved.',
+      made: 'Made with love for learning',
+    },
+  },
+  ar: {
+    nav: {
+      home: 'الرئيسية',
+      about: 'من نحن',
+      activities: 'أنشطة',
+      contact: 'اتصل بنا',
+      cta: 'اتصل بنا',
+    },
+    hero: {
+      badge: 'مركز تدريب',
+      title1: 'ملاك',
+      title2: 'سنترا',
+      subtitle: 'مركز تعليم وتدريب يقدم برامج متنوعة: القرآن والفرنسية والإنجليزية والرسم والقراءة',
+      cta1: 'أنشطتنا',
+      cta2: 'اتصل بنا',
+    },
+    about: {
+      badge: 'من نحن',
+      title: 'من نحن',
+      description: 'مركز مالك هو مؤسسة تعليم وتدريب مكرسة للتميز. أسسه مالك، يقدم مركزنا برامج متنوعة لجميع أفراد العائلة: دروس القرآن واللغات والفن والمزيد.',
+      features: [
+        {
+          title: 'تعلم القرآن',
+          desc: 'دروس التلاوة والحفظ والتجويد مع معلمينا المؤهلين. تعلم الكتاب المقدس في بيئة مرحبة.',
+        },
+        {
+          title: 'نادي الفرنسي',
+          desc: 'تعلم اللغة الفرنسية مع متحدثيها الأصليين. دروس لجميع المستويات.',
+        },
+        {
+          title: 'نادي الإنجليزية',
+          desc: 'أتقن الإنجليزية بطرقنا المبتكرة. المحادثة والقواعد والتحضير للشهادات.',
+        },
+        {
+          title: 'الرسم والفن',
+          desc: 'طور إبداعك ورش الرسم لدينا. الفن التقليدي والعصري لجميع الأعمار.',
+        },
+        {
+          title: 'نادي القراءة',
+          desc: 'ثراء معرفتك بمكتبتنا ونوادي القراءة. طور حب التعلم.',
+        },
+        {
+          title: 'نادي الصيف',
+          desc: 'برنامج خاصduring العطل الصيفية. أنشطة ترفيهية وتعليمية لأطفالك.',
+        },
+      ],
+    },
+    activities: {
+      badge: 'أنشطتنا',
+      title: 'اكتشف أنشطتنا',
+      description: 'برامج متنوعة لجميع الأعمار والأذواق',
+      learn: 'اكتشف',
+      quran: {
+        title: 'تعلم القرآن',
+        desc: 'دروس كاملة في التلاوة والحفظ والتجويد. معلمونا ذوو الخبرة يرافقونك في رحلتك الروحية.',
+        features: ['تلاوة صحيحة', 'حفظ موجه', 'تجويد متقدم', 'حفظ كامل'],
+      },
+      french: {
+        title: 'نادي الفرنسي',
+        desc: 'دروس فرنسية لجميع المستويات. طرق حديثة وتفاعلية لتعلم سريع وفعال.',
+        features: ['محادثة', 'قواعد', 'تعبير كتابي', 'تحضير DELF'],
+      },
+      english: {
+        title: 'نادي الإنجليزية',
+        desc: 'أتقن الإنجليزية مع معلمونا المعتمدين. دروس عملية تركز على المحادثة.',
+        features: ['Speaking', 'Writing', 'Grammar', 'IELTS Preparation'],
+      },
+      paint: {
+        title: 'الرسم والفنون',
+        desc: 'ورش إبداعية لتطوير موهبتك الفنية. زيت وأكواريل ورسم وفنون تشكيلية.',
+        features: ['الرسم', 'التصميم', 'الفنون التشكيلية', 'المعارض'],
+      },
+      book: {
+        title: 'نادي القراءة',
+        desc: 'طور حب القراءة وأثرِ معرفتك. مكتبة غنية وجلسات قراءة حماسية.',
+        features: ['المكتبة', 'نوادي القراءة', 'القصص', 'النقاشات'],
+      },
+      summer: {
+        title: 'نادي الصيف',
+        desc: 'برنامج خاصduring العطل الصيفية مع أنشطة ترفيهية وتعليمية.',
+        features: ['أنشطة رياضية', 'رحلات تعليمية', 'ترفيه', 'تحسين'],
+      },
+    },
+    kids: {
+      badge: 'تعلم ممتع',
+      title: 'التعلم من خلال اللعب',
+      description: 'طرقنا التعليمية تحول كل درس إلى مغامرة. الأطفال يتعلمون أفضل عندما يتمتعون!',
+      items: [
+        {
+          title: 'ألعاب تعليمية',
+          desc: 'اختبارات تفاعلية وتحديات لإثارة فضول الأطفال الطبيعي.',
+          emoji: 'Puzzle',
+        },
+        {
+          title: 'ورش إبداعية',
+          desc: 'رسم وحرف يدوية وإبداع فني لتطوير خيال الأطفال.',
+          emoji: 'Palette',
+        },
+        {
+          title: 'قصص وحكايات',
+          desc: 'قصص جميلة وراوون شغوفون يحيون الدروس.',
+          emoji: 'Book',
+        },
+        {
+          title: 'أغاني وموسيقى',
+          desc: 'ألحان وأغاني تعليمية للتعلم بالإيقاع.',
+          emoji: 'Music',
+        },
+      ],
+    },
+    contact: {
+      badge: 'اتصل بنا',
+      title: 'اتصل بنا',
+      formTitle: 'أرسل لنا رسالة',
+      name: 'اسمك',
+      email: 'بريدك الإلكتروني',
+      subject: 'اختر نشاطا',
+      message: 'رسالتك...',
+      send: 'إرسال الرسالة',
+      phone: 'الهاتف / واتساب',
+      facebook: 'فيسبوك',
+      facebookLink: 'تابعنا على فيسبوك',
+      address: 'العنوان',
+      addressValue: 'جمعة3 تباع، بالقرب من مسجد تباع',
+      hours: 'ساعات العمل',
+      hoursValue: 'السبت - الاثنين: 8 صباحا - 6 مساء',
+      ctaTitle: 'سجل الآن!',
+      ctaDesc: 'أماكن محدودة - اتصل بنا مباشرة',
+    },
+    footer: {
+      desc: 'مركز تعليم أسسه مالك. القرآن واللغات والفن والمزيد.',
+      quickLinks: 'روابط سريعة',
+      activities: 'أنشطتنا',
+      contact: 'اتصل بنا',
+      copyright: '2026 مركز مالك. جميع الحقوق محفوظة.',
+      made: 'صنع بحب للتعلم',
+    },
+  },
+}
+
+export default translations
